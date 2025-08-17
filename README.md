@@ -51,7 +51,7 @@ This app allows you to **add, check, and delete tasks** with persistence using *
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/your-username/todo-app.git
+   git clone https://github.com/malika34/Todo-app-js-project.git
    ```
 2. Open the folder in your code editor.
 
@@ -59,7 +59,7 @@ This app allows you to **add, check, and delete tasks** with persistence using *
 
 📌 Live Demo
 
-👉 []
+👉 [https://malik-todo-app.vercel.app/]
 
 🎯 **Learning Outcomes**
 
